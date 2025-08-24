@@ -1,0 +1,59 @@
+/* Contenedor centrado */
+.registro {
+  height: 100vh;
+  display: flex;
+  justify-content: center; /* centra horizontal */
+  align-items: center;     /* centra vertical */
+}
+
+/* Caja del formulario */
+.registro-caja {
+  background: rgba(255, 255, 255, 0.8); /* fondo clarito */
+  padding: 2rem 3rem;
+  border-radius: 12px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem; /* separación entre inputs y botones */
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Título */
+.registro-caja h2 {
+  margin-bottom: 1rem;
+  color: #333;
+  font-family: Arial, sans-serif;
+}
+
+/* Inputs */
+.registro-caja input {
+  padding: 0.7rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* Botones */
+.registro-caja button {
+  padding: 0.7rem;
+  border: none;
+  border-radius: 6px;
+  background: #4a90e2;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.registro-caja button:hover {
+  background: #357ab8;
+}
+
+/* Botón "Volver" diferenciado */
+.registro-caja button:last-of-type {
+  background: #aaa;
+}
+
+.registro-caja button:last-of-type:hover {
+  background: #888;
+}

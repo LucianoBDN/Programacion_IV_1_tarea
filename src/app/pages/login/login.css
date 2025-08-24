@@ -1,0 +1,52 @@
+/* Centrado del contenedor */
+.login {
+  height: 100vh;
+  display: flex;
+  justify-content: center; /* centra horizontal */
+  align-items: center;     /* centra vertical */
+}
+
+/* Caja del login */
+.login-caja {
+  background: rgba(252, 239, 239, 0.8); /* gris clarito transparente */
+  padding: 2rem 3rem;
+  border-radius: 12px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15); /* sutil */
+}
+
+/* Inputs */
+.login-caja input {
+  padding: 0.7rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* Botón */
+.login-caja button {
+  padding: 0.7rem;
+  border: none;
+  border-radius: 6px;
+  background: #4a90e2;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-caja button:last-of-type {
+  background: #aaa;
+}
+
+.login-caja button:last-of-type:hover {
+  background: #888;
+}
+
+
+.login-caja button:hover {
+  background: #357ab8;
+}

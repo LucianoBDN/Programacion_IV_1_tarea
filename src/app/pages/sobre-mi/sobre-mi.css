@@ -1,0 +1,44 @@
+.sobre-mi {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sobre-mi-caja {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 2rem 3rem;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 600px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.sobre-mi-caja h2 {
+  margin-bottom: 1rem;
+  color: #333;
+  font-family: Arial, sans-serif;
+}
+
+.sobre-mi-caja p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: #444;
+  margin-bottom: 2rem;
+}
+
+/* Botón volver */
+.sobre-mi-caja .btn-volver {
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  background: #aaa;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.sobre-mi-caja .btn-volver:hover {
+  background: #888;
+}
